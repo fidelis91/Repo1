@@ -1,10 +1,1 @@
- Volume in drive C has no label.
- Volume Serial Number is A822-1DFC
-
- Directory of C:\Users\User\Desktop\MyProject
-
-05/16/2025  02:30 PM    <DIR>          .
-05/16/2025  02:30 PM    <DIR>          ..
-05/16/2025  02:30 PM                 0 test1.txt
-               1 File(s)              0 bytes
-               2 Dir(s)  397,172,727,808 bytes free
+Change 1
